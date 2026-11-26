@@ -1,9 +1,83 @@
 {
     "resourceType": "Patient",
     "id": "2be384aa-a008-41fc-a924-9bc872d991cb",
+    "extension": [
+        {
+            "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionPatientEthnicity",
+            "valueCoding": {
+                "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianEthnicGroup",
+                "code": "99",
+                "display": "Ninguna de las anteriores"
+            }
+        }
+    ],
     "identifier": [
         {
-            
+            "use": "official",
+            "type": {
+                "coding": [
+                    {
+                        "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                        "code": "PN",
+                        "display": "Person number"
+                    },
+                    {
+                        "system": "https://fhir.minsalud.gov.co/rda/CodeSystem/ColombianPersonIdentifier",
+                        "code": "CC",
+                        "display": "Cédula de ciudadanía"
+                    }
+                ]
+            },
+            "system": "https://fhir.minsalud.gov.co/rda/NamingSystem/RNEC",
+            "value": "28374087230",
+            "period": {
+                "start": "2003-02-24"
+            }
+        },
+        {
+            "use": "usual",
+            "type": {
+                "coding": [
+                    {
+                        "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                        "code": "MR",
+                        "display": "Medical record number"
+                    }
+                ],
+                "text": "Número de historia clínica"
+            },
+            "system": "http://MiHospital.org/NamingSystem/sistema-historias-clinicas",
+            "value": "28374087230"
         }
-    ]
+    ],
+    "active": true,
+    "name": [
+        {
+            "use": "official",
+            "family": "Pérez Rodríguez",
+            "_family": {
+                "extension": [
+                    {
+                        "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionFathersFamilyName",
+                        "valueString": "Pérez"
+                    },
+                    {
+                        "url": "https://fhir.minsalud.gov.co/rda/StructureDefinition/ExtensionMothersFamilyName",
+                        "valueString": "Rodríguez"
+                    }
+                ]
+            },
+            "given": [
+                "Carlos",
+                "Augusto"
+            ]
+        },
+        {
+            "use": "usual",
+            "text": "Augusto Pérez Rodríguez"
+        }
+    ],
+    "gender": "male",
+    "birthDate": "1985-02-23",
+    "deceasedDateTime": false
 }
